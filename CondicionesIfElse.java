@@ -19,6 +19,8 @@ public class CondicionesIfElse {
 
         int temperatura = 25;
 
-        if 
+        if (temperatura > 30) {
+            
+        }
     }
 }
